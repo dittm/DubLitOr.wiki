@@ -24,6 +24,12 @@ Die breite Öffentlichkeit wird durch die innovative Nutzung von Technologie und
 
 ## Definition der Rollen des Projektteams und externe Akteure
 
+Vorname | Nachname | Geschlecht | Akademischer Grad | Position | Rolle
+--------|----------|------------|-------------------|----------|-------
+Melanie | Frauendorfer | weiblich | Mag. Dr.phil. BA. | Senior PostDoc | Projektmanagerin
+Johanna | Ofenauer | weiblich | Ba. MA. MA. | PraeDoc | Literaturwissenschaftlerin
+Christina | Dittmann | weiblich | Bsc. Msc. | PraeDoc | DH-Entwicklerin
+
 ### Universität Graz, Institut Zentrum für Informationsmodellierung - Austrian Center for Digital Humanities
 * Christina Dittmann: Digitalisierung des Romans, Unterstützung bei der Textannotation mit entsprechender Software, Verknüpfung von Text, Fotos und Geodaten, Webentwicklung, Implementierung des GIS, Bereitstellung der Daten über das Repositorium, Entwicklung des Open-Source-Tools
 * Melanie Frauendorfer: Projektleitung, Koordinierung der digitalen Forschung, Überblick über die Auswahl der Romanausgabe, Sicherstellung der Datenqualität, Verantwortung für die fristgerechte Entwicklung und Veröffentlichung des Open-Source-Tools, Kommunikation mit Stakeholdern, Dokumentation des Projektfortschritts, Budgetplanung und -kontrolle
@@ -32,7 +38,7 @@ Die breite Öffentlichkeit wird durch die innovative Nutzung von Technologie und
 * Johanna Ofenauer: Auswahl der Romanausgabe, Analyse des Romans, Textannotation, enge Zusammenarbeit mit DH-Entwicklern, Auswahl entsprechender Fotos, Recherche nach weiteren projektrelevanten Materialien, Überprüfung der digitalen Ausgabe und geografischen Karte auf Genauigkeit und Vollständigkeit, Beteiligung an der Projektkommunikation, Dokumentation der Forschungs- und Arbeitsprozesse
 
 ### National Library of Ireland, Dublin
-Bereitstellung der literarischen und visuellen Kulturgüter
+* Bereitstellung der literarischen und visuellen Kulturgüter
 
 ### University College Dublin, James Joyce Research Centre
-Beratung und Implementierung der Gamification-Elemente
+* Beratung und Implementierung der Gamification-Elemente
