@@ -1,6 +1,8 @@
 # Willkommen zum DublitOr Wiki!
 
 
+***
+
 # Inhaltsverzeichnis
 * [Projektbeschreibung](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung)
 * [Projektstrukturplan](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan)
