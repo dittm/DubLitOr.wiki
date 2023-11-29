@@ -1,1 +1,3 @@
-Welcome to the DubLitOr wiki!
+Willkommen zum DublitOr Wiki!
+
+
