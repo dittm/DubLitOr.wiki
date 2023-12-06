@@ -14,6 +14,10 @@
 
 * NER
 * GIS
+* GAMS
+* API
+* FAIR
+* TEI
 
 # Glossar
 
