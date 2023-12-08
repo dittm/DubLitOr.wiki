@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 
 * [Abstract](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Abstract)
-* [Situationsanalyse/IST-Zustand](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Situationsanalyse/IST-Zustand)
+* [Situationsanalyse/IST-Zustand](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Situationsanalyse)
 * [Wissenschaftlicher Mehrwert](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Wissenschaftlicher-Mehrwert)
 * [Zielgruppen](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Zielgruppen)
 * [Definition der Rollen des Projektteams und externe Akteure](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Definition-der-Rollen-des-Projektteams-und-externe-Akteure)
@@ -11,7 +11,7 @@
 Der Roman *Ulysses* des irischen Schriftstellers James Joyce wird in der Literaturwissenschaft allgemein als Meisterwerk angesehen. Angelehnt an Homers *Odyssee* handelt die Erzählung vom 16. Juni 1904 im Leben des Protagonisten Leopold Bloom in Dublin. Literaturwissenschaftlich ist der Roman dem Genre Großstadtroman zuzuordnen, das eine Sonderform des Gesellschaftsromans darstellt und einen zentralen Platz in der Literatur des frühen 20. Jahrhunderts einnimmt.
 Das DubLitOr-Projekt setzt sich nun zum Ziel, die im Roman vorkommenden Orte in den Mittelpunkt zu rücken, um so eine neue Art des Leseerlebnisses zu schaffen. Durch eine interaktive Karte werden eine visuelle Reise durch *Ulysses* und gleichzeitig die digitale Erkundung Dublins ermöglicht. Fotos vom Anfang des 20. Jahrhunderts sowie die Präsentation der zugehörigen Textpassagen sind weitere Bestandteile des Projekts. Im Zuge dessen ist die Identifikation und Annotation der Orte im Roman vonnöten, was durch Named Entity Recognition (NER) erreicht werden soll. Darüber hinaus werden die Orte georeferenziert, damit sie anschließend vom Geoinformationssystem (GIS) weiterverwendet werden können. Schließlich soll am Ende ein Open-Source-Tool entstehen, das es erlaubt, weitere Großstadtromane wie in diesem Projekt zu analysieren und aufbereiten zu können. Obwohl hier der Großstadtroman im Mittelpunkt steht, soll es auch möglich sein, das Tool auf andere literarische Objekte, in denen Orte eine Rolle spielen, anwenden zu können.
 
-# Situationsanalyse/IST-Zustand
+# Situationsanalyse
 
 Die Hauptquelle für die literarische Daten ist die National Library of Ireland (NLI) in Dublin. Alle Daten, sei es der Roman selbst oder die Fotografien, werden von der NLI an das Projektteam als Scans übermittelt. Die Datenformate werden mit der Partnerinstitution abgesprochen, was sicherstellt, dass die Daten in einem einheitlichen und standardisierten Format vorliegen. Insgesamt wird durch diese sorgfältige Datenerfassung und -vorbereitung eine solide Grundlage für die weiteren Schritte des Projekts geschaffen. Das James Joyce Research Centre am University College Dublin dient als Partner und Berater vor Ort, der hauptsächlich für die Implementierung der Gamification-Elemente verantwortlich ist. Der Universität Graz mit ihren Instituten Zentrum für Informationsmodellierung als Lead und Germanistik fällt die Verarbeitung und Präsentation der Daten zu. Die klare Kommunikation und Abstimmung zwischen allen Projektpartnern in Bezug auf Datenformate, den Projektfortschritt und Ähnliches tragen zu einem reibungslosen Ablauf des Projekts bei.
 
