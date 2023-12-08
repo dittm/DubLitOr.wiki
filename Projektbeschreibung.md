@@ -1,3 +1,8 @@
+# Inhaltsverzeichnis
+
+* [DubLitOr-Wiki](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#DubLitOr-Wiki)
+* [Situationsanalyse/IST-Zustand](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Situationsanalyse/IST-Zustand)
+
 # DubLitOr-Wiki
 
 Der Roman Ulysses des irischen Schriftstellers James Joyce wird in der Literaturwissenschaft allgemein als Meisterwerk angesehen. Angelehnt an Homers Odyssee handelt die Erzählung vom 16. Juni 1904 im Leben des Protagonisten Leopold Bloom in Dublin. Literaturwissenschaftlich ist der Roman dem Genre Großstadtroman zuzuordnen, das eine Sonderform des Gesellschaftsromans darstellt und einen zentralen Platz in der Literatur des frühen 20. Jahrhunderts einnimmt.
