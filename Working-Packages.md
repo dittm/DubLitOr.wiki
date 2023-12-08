@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 
-* [WP 0: Administration](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-0:-Administration)
+* [WP 0: Administration](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-0-Administration)
 
 # WP 0: Administration
 
