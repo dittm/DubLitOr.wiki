@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 
 * [Literatur](https://github.com/dittm/DubLitOr/wiki/Anhang#Literatur)
-* [Abkürzungen](https://github.com/dittm/DubLitOr/wiki/Anhang#Abkuerzungen)
+* [Abkürzungen](https://github.com/dittm/DubLitOr/wiki/Anhang#Abkürzungen)
 * [Glossar](https://github.com/dittm/DubLitOr/wiki/Anhang#Glossar)
 
 # Literatur
