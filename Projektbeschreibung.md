@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 
 * [Abstract](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Abstract)
-* [Situationsanalyse/IST-Zustand](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Situationsanalyse)
+* [Situationsanalyse](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Situationsanalyse)
 * [Wissenschaftlicher Mehrwert](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Wissenschaftlicher-Mehrwert)
 * [Zielgruppen](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Zielgruppen)
 * [Definition der Rollen des Projektteams und externe Akteure](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Definition-der-Rollen-des-Projektteams-und-externe-Akteure)
