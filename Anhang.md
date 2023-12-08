@@ -1,3 +1,9 @@
+# Inhaltsverzeichnis
+
+* [Literatur](https://github.com/dittm/DubLitOr/wiki/Anhang#Literatur)
+* [Abkürzungen](https://github.com/dittm/DubLitOr/wiki/Anhang#Abkuerzungen)
+* [Glossar](https://github.com/dittm/DubLitOr/wiki/Anhang#Glossar)
+
 # Literatur
 1. Berzeviczy, Klára: Gelebte Milieus und virtuelle Räume : der Raum in der Literatur- und Kulturwissenschaft. Berlin: Frank & Timme, 2009.
 1. Ellmann, Richard: James Joyce. New York: Oxford University Press, 1982.
