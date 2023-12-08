@@ -1,6 +1,12 @@
 # Inhaltsverzeichnis
 
 * [WP 0: Administration](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-0-Administration)
+* [WP 1: Hintergrundrecherche](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-1-Hintergrundrecherche)
+* [WP 2: Kodierung](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-2-Kodierung)
+* [WP 3: Visualisierung](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-3-Visualisierung)
+* [WP 4: Open Source Tool](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-4-Open-Source-Tool)
+* [WP 5: Dissemination](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-5-Dissemination)
+* [WP 6: Datenkuration](https://github.com/dittm/DubLitOr/wiki/Working-Packages#WP-6-Datenkuration)
 
 # WP 0: Administration
 
