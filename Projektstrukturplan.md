@@ -3,7 +3,7 @@
 * [Working Packages](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan#Working-Packages)
 * [Visuelle Darstellung des Projektstrukturplans](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan#Visuelle-Darstellung-des-Projektstrukturplans)
 * [Aufwands- und Risikoabschätzung](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan#Aufwands--und-Risikoabschätzung)
-    * [Aufwandsabschätzung](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan#Aufwands--und-Risikoabschätzung#Aufwandsabschätzung)
+    * [Aufwandsabschätzung](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan#Aufwandsabschätzung)
     * [Risikoabschätzung](https://github.com/dittm/DubLitOr/wiki/Projektstrukturplan#Risikoabschätzung)
 
 # Working Packages
