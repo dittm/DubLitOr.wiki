@@ -20,13 +20,13 @@ siehe
 
 | Working Package | Zeitaufwand/h |
 |-----------------|---------------|
-| Administration |  |
-| Hintergrundrecherche |  |
-| Kodierung |  |
-| Visualisierung |  |
-| Open Source Tool |  |
-| Dissemination |  |
-| Datenkuration |  |
+| Administration | 595 |
+| Hintergrundrecherche | 595 |
+| Kodierung | 893 |
+| Visualisierung | 595 |
+| Open Source Tool | 521 |
+| Dissemination | 372 |
+| Datenkuration | 149 |
 
 ## Risikoabschätzung
 
