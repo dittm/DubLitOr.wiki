@@ -18,6 +18,8 @@ siehe
 
 ## Aufwandsabschätzung
 
+Das Projektteam wendet für das Projekt insgesamt 60 Stunden pro Woche im Zeitraum von zwei Jahren auf. Das ergibt 3.720 Arbeitsstunden.
+
 | Working Package | Zeitaufwand/h |
 |-----------------|---------------|
 | Administration | 595 |
