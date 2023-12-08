@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 
 * [DubLitOr-Wiki](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#DubLitOr-Wiki)
-* [Situationsanalyse/IST-Zustand](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung#Situationsanalyse/IST-Zustand)
+* [Situationsanalyse/IST-Zustand](https://github.com/dittm/DubLitOr/wiki/Projektbeschreibung##Situationsanalyse/IST-Zustand)
 
 # DubLitOr-Wiki
 
