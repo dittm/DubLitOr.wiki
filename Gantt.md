@@ -7,3 +7,4 @@
 
 
 # Visuelle Darstellung
+![Gantt](https://github.com/dittm/DubLitOr/blob/da8c6d772aa17a2079468db510d281bf07f05d2d/gantt.png)
