@@ -38,7 +38,7 @@ Die breite Öffentlichkeit wird durch die innovative Nutzung von Technologie und
 Vorname | Nachname | Geschlecht | Akademischer Grad | Position | Rolle
 --------|----------|------------|-------------------|----------|-------
 Melanie | Frauendorfer | weiblich | Mag. Dr.phil. BA. | Senior PostDoc | Projektmanagerin
-Johanna | Ofenauer | weiblich | Ba. MA. MA. | PraeDoc | Literaturwissenschaftlerin
+Johanna | Ofenauer | weiblich | BA. MA. MA. | PraeDoc | Literaturwissenschaftlerin
 Christina | Dittmann | weiblich | Bsc. Msc. | PraeDoc | DH-Entwicklerin
 
 ## Universität Graz, Institut Zentrum für Informationsmodellierung - Austrian Center for Digital Humanities
