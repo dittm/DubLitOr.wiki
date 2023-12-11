@@ -18,16 +18,16 @@
 
 # Abkürzungen
 
-* NER
-* GIS
-* GAMS
-* API
-* FAIR
-* TEI
+* API: Application Programming Interface
+* FAIR: Findability, Accessibility, Interoperability, Reusability
+* GAMS: Geisteswissenschaftliches Asset Management System
+* GIS: Geoinformationssystem
+* NER: Named Entity Recognition
+* TEI: Text Encoding Initiative
 
 # Glossar
 
-* Annotation
-* Georeferenzierung
-* Open Source
-* Gamification
+* Annotation: https://vocabs.dariah.eu/tadirah/de/page/annotating?clang=en
+* Gamification: https://vocabs.dariah.eu/tadirah/de/page/gamification?clang=en
+* Georeferenzierung: https://vocabs.dariah.eu/tadirah/de/page/georeferencing?clang=en
+* Open Source: https://vocabs.acdh.oeaw.ac.at/dha_taxonomy/en/page/Concept61
