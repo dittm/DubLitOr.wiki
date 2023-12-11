@@ -62,8 +62,8 @@ ID | Task | Abhängigkeit | Start | Ende | Zuständig
 ## WP 5: Dissemination
 ID | Task | Abhängigkeit | Start | Ende | Zuständig
 -- | ---- | ------------ | ----- | ---- | --------- 
-5.1 | Projektberichte via Soziale Medien | Dissemination | 01.01.2025 | 28.02.2025 | Melanie Frauendorfer
-5.2 | Konferenz-Präsentationen | Dissemination | 01.03.2025 | 30.04.2025 | Melanie Frauendorfer
+5.1 | Projektberichte via Soziale Medien | - | 01.01.2025 | 28.02.2025 | Melanie Frauendorfer
+5.2 | Konferenz-Präsentationen | - | 01.03.2025 | 30.04.2025 | Melanie Frauendorfer
 5.3 | Wissenschaftliche Artikel | - | 01.05.2024 | 30.06.2025 | Melanie Frauendorfer
 5.4 | Verteilung und Platzierung der QR Codes | Task 4.5 | 01.07.2025 | 31.08.2025 | Melanie Frauendorfer
 5.5 | GAMS Infrastruktur | - | 01.09.2025 | 31.10.2025 | Melanie Frauendorfer
