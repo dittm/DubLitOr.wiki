@@ -21,13 +21,13 @@ Das Projektteam wendet für das Projekt insgesamt 60 Stunden pro Woche im Zeitra
 
 | Working Package | Zeitaufwand/h |
 |-----------------|---------------|
-| Administration | 595 |
-| Hintergrundrecherche | 595 |
-| Kodierung | 893 |
-| Visualisierung | 595 |
-| Open Source Tool | 521 |
-| Dissemination | 372 |
-| Datenkuration | 149 |
+| 0 Administration | 595 |
+| 1 Hintergrundrecherche | 595 |
+| 2 Kodierung | 893 |
+| 3 Visualisierung | 595 |
+| 4 Open Source Tool | 521 |
+| 5 Dissemination | 372 |
+| 6 Datenkuration | 149 |
 
 ## Risikoabschätzung
 
