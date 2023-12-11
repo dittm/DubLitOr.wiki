@@ -11,8 +11,7 @@
 siehe [Working Packages](https://github.com/dittm/DubLitOr/wiki/Working-Packages)
 
 # Visuelle Darstellung des Projektstrukturplans
-
-siehe 
+![](https://github.com/dittm/DubLitOr/blob/56b588cd7b52a6e9cf0984119f9a85dd81e991a0/psp.png)
 
 # Aufwands- und Risikoabschätzung
 
