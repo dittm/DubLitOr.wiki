@@ -81,4 +81,4 @@ ID | Task | Abhängigkeit | Start | Ende | Zuständig
 6.5 | Veröffentlichung Datendumps | - | 01.10.2025 | 01.11.2025 | Christina Dittmann
 
 # Visuelle Darstellung
-![Gantt](https://github.com/dittm/DubLitOr/blob/da8c6d772aa17a2079468db510d281bf07f05d2d/gantt.png)
+![Gantt](https://github.com/dittm/DubLitOr/blob/d29fbc03bb72c5ec995ef0c20631c6ff43be4be2/gantt.png)
